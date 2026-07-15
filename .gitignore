@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+backend/.env
+backend/serviceAccountKey.json
+backend/venv/
+backend/backend_server.err.log
+backend/backend_server.out.log
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS
+.DS_Store
